@@ -3,8 +3,6 @@
 The system monitor of Dot Desktop. It shows CPU, memory, disk, network
 and GPU usage, and lists the running processes so they can be stopped.
 
-<img src="screenshots/system-monitor.png" alt="System Monitor" width="913">
-
 ## Dependencies
 
 System Monitor uses dot-toolkit and ICU; GoogleTest for the tests.
