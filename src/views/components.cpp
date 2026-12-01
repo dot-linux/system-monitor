@@ -9,7 +9,7 @@
 #include <algorithm>
 #include <cmath>
 
-using namespace cutefish::ui;
+using namespace dot::ui;
 
 static constexpr double kRowHeight = 44;
 static constexpr double kInset = 16;
@@ -67,7 +67,7 @@ void Plate::paint(Painter& painter)
 
 void paintSeparator(Painter& painter, double x, double bottom, double width)
 {
-    // FishUI's Separator: a RoundedRectangle 1 / Dpi.ratio high on the bottom edge, snapped as PixelGrid does.
+    // DotUI's Separator: a RoundedRectangle 1 / Dpi.ratio high on the bottom edge, snapped as PixelGrid does.
     const double height = 1 / painter.scale();
     painter.drawRoundedRect({x, bottom - height, width, height}, {0, 0, themeCorners()}, color(ColorId::Separator));
 }

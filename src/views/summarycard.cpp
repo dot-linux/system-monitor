@@ -16,8 +16,8 @@
 
 #include <algorithm>
 
-using namespace cutefish::ui;
-using cutefish::i18n::tr;
+using namespace dot::ui;
+using dot::i18n::tr;
 
 static constexpr double kPadding = 12;
 static constexpr double kIcon = 16;
@@ -35,7 +35,7 @@ void SidebarButton::paint(Painter& painter)
 {
     const Theme& theme = Theme::current();
     const Color accent = accentColor();
-    // FishUI's RoundedRectangle with a border of 1 / Dpi.ratio: one device pixel.
+    // DotUI's RoundedRectangle with a border of 1 / Dpi.ratio: one device pixel.
     const bool bordered = m_selected || hasVisibleFocus();
     painter.drawRoundedRect(localRect(), {theme.mediumRadius, 0, themeCorners()},
                             m_selected ? accent.withAlpha(theme.darkMode ? 0.15 : 0.09) : theme.secondBackground,

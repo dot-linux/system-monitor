@@ -11,7 +11,7 @@
 
 class HistoryGraph;
 
-namespace cutefish::ui {
+namespace dot::ui {
 class ColumnLayout;
 }
 
@@ -24,7 +24,7 @@ public:
     void setTitle(std::string title);
     void setValue(std::string value);
     void setSubtitle(std::string subtitle);
-    void setColors(cutefish::ui::Color primary, cutefish::ui::Color secondary);
+    void setColors(dot::ui::Color primary, dot::ui::Color secondary);
     void setSeries(std::vector<double> values, std::vector<double> secondaryValues, std::vector<int64_t> timestamps,
                    int64_t duration);
     void setMaximum(double maximum);
@@ -35,7 +35,7 @@ public:
 
     HistoryGraph* graph() const { return m_graph; }
 
-    cutefish::ui::SizeF sizeHint() const override { return {0, 276}; }
+    dot::ui::SizeF sizeHint() const override { return {0, 276}; }
 
 protected:
     void layout() override;
@@ -43,18 +43,18 @@ protected:
 private:
     void updateScale();
 
-    cutefish::ui::ColumnLayout* m_column;
-    cutefish::ui::Label* m_title;
-    cutefish::ui::Label* m_value;
-    cutefish::ui::Label* m_subtitle;
-    cutefish::ui::Label* m_scale;
+    dot::ui::ColumnLayout* m_column;
+    dot::ui::Label* m_title;
+    dot::ui::Label* m_value;
+    dot::ui::Label* m_subtitle;
+    dot::ui::Label* m_scale;
     HistoryGraph* m_graph;
-    cutefish::ui::Label* m_duration;
-    cutefish::ui::Label* m_primaryLegend;
-    cutefish::ui::Label* m_secondaryLegend;
-    cutefish::ui::Label* m_now;
+    dot::ui::Label* m_duration;
+    dot::ui::Label* m_primaryLegend;
+    dot::ui::Label* m_secondaryLegend;
+    dot::ui::Label* m_now;
     std::string m_scaleText;
     double m_maximum = 100;
-    cutefish::ui::Color m_primary;
-    cutefish::ui::Color m_secondary;
+    dot::ui::Color m_primary;
+    dot::ui::Color m_secondary;
 };

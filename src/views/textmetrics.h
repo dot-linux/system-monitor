@@ -5,7 +5,7 @@
 
 #include "ui/label.h"
 
-// What FishUI.AlignedLabel places text by, in logical pixels at the label's scale.
+// What DotUI.AlignedLabel places text by, in logical pixels at the label's scale.
 struct TextMetrics
 {
     // The top of the line to the baseline.
@@ -15,7 +15,7 @@ struct TextMetrics
     double capHeight = 0;
 };
 
-TextMetrics textMetrics(const cutefish::ui::Label* label);
+TextMetrics textMetrics(const dot::ui::Label* label);
 
 // A logical length on the device pixel grid of the view's window.
-double snapToDevice(const cutefish::ui::View* view, double value);
+double snapToDevice(const dot::ui::View* view, double value);

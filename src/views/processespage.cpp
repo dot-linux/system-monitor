@@ -22,9 +22,9 @@
 #include <algorithm>
 #include <array>
 
-using namespace cutefish::ui;
-using cutefish::i18n::tr;
-using cutefish::i18n::trNoop;
+using namespace dot::ui;
+using dot::i18n::tr;
+using dot::i18n::trNoop;
 
 static constexpr double kMargin = 12;
 static constexpr double kTop = 22;
@@ -171,7 +171,7 @@ public:
     }
 
     bool acceptsPointer() const override { return true; }
-    // A Tab stop without a focus ring, as FishUI's AbstractButton.
+    // A Tab stop without a focus ring, as DotUI's AbstractButton.
     bool acceptsFocus() const override { return true; }
 
     std::function<void()> onClicked;

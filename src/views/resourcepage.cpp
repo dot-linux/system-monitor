@@ -19,11 +19,11 @@
 #include <cmath>
 #include <iterator>
 
-using namespace cutefish::ui;
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
-using cutefish::i18n::trn;
-using cutefish::i18n::trNoop;
+using namespace dot::ui;
+using dot::i18n::format;
+using dot::i18n::tr;
+using dot::i18n::trn;
+using dot::i18n::trNoop;
 
 static constexpr double kTileWidth = 150;
 static constexpr double kTileSpacing = 12;
@@ -82,7 +82,7 @@ void ResourcePage::setPage(int page)
 
 Label* ResourcePage::addHeading(const char* text)
 {
-    // FishUI's leftPadding: the text starts at the cards' text edge.
+    // DotUI's leftPadding: the text starts at the cards' text edge.
     auto* row = m_layout->addChild<Row>();
     row->setMargins({16, 0, 0, 0});
     row->setLayoutHints({.fillWidth = true});
